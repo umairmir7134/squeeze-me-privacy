@@ -47,7 +47,7 @@
     <div class="meta">
       <strong>App Name:</strong> Squeeze Me (Package ID: <code>com.umair.squeezeme</code>)<br />
       <strong>Developer / Publisher:</strong> Muhammad Umair Ikram (Kaboapps)<br />
-      <strong>Effective Date:</strong> December 16, 2026
+      <strong>Effective Date:</strong> December 31, 2026
     </div>
 
     <p>
@@ -57,41 +57,24 @@
 
     <h2>1. Information We Collect and Store</h2>
     <ul>
-      <li>
-        <strong>Local Game Progress &amp; Preferences:</strong> Game settings (sound, vibration, size guide ring),
-        player display name, best score, coin balance, unlocked skins/trails, and daily mission/streak progress
-        are stored locally on your device using browser/app storage (such as <code>localStorage</code>).
-      </li>
-      <li>
-        <strong>Third-Party Services (Ads &amp; Backend Infrastructure):</strong> Depending on the build version,
-        the game may integrate third-party services such as Google AdMob (for optional rewarded or interstitial
-        advertisements), Google Play Billing (for optional in-app purchases), and Firebase services (such as
-        anonymous authentication, cloud score syncing, or analytics). These third-party SDKs may process
-        device identifiers, IP address, or ad/app interaction data in accordance with their own privacy policies.
-      </li>
+      <li><strong>Guest play:</strong> Game settings, name, selected country, avatar choice, scores, coins, unlocked skins and rewards are stored on your device. Online features require sign-in where indicated.</li>
+      <li><strong>Google sign-in:</strong> Firebase Authentication identifies your account. Google may provide your account identifier, email address, display name and profile image for sign-in and your own account display. We do not publish your Google profile photo in public player listings in version 5.8 and later.</li>
+      <li><strong>Cloud progress:</strong> When signed in, Firebase and our online server store your game account, player ID, nickname, selected country, avatar choice, scores, coins, unlocked and selected skins, practice progress, missions and rewards so that progress can be restored and synchronized.</li>
+      <li><strong>Online play:</strong> Friend search queries, relationships, requests, room invitations, presence, duel results, ranked run validation data, and player reports are processed to operate social and ranking features, maintain fair play and prevent misuse. Country is chosen by the player; we do not use GPS for country selection. Friend search queries are sent to the online server to find other players. The game does not maintain a personal search-history list, but hosting and security logs may contain request information.</li>
+      <li><strong>Profile avatars:</strong> You may choose one of nine free illustrated human portraits in Profile. Your selection is saved to your account when signed in, and may appear in public rankings, on the World Champion card and in friend/player lists. This is independent of gameplay skin ownership. A default illustrated portrait is shown to other players if no avatar is chosen. From version 6.0 you may instead display your Google profile image or a photo selected from your device gallery on your own device. Gallery images are cropped and stored locally, never uploaded to the game server or displayed to other players. Choosing an illustrated portrait or Google photo removes the stored gallery image; deleting your game account removes the device-local account photo. Your illustrated avatar remains visible to other players.</li>
+      <li><strong>Service data:</strong> Depending on the version, Google/Firebase, Render, Google Play Billing and Google AdMob may process authentication, network and device information, purchase information, or advertising and app interaction data needed for the enabled features. Advertising and purchases apply only in builds that include them.</li>
     </ul>
-
     <h2>2. How We Use Information</h2>
     <ul>
-      <li>To save and restore your gameplay progress, settings, and unlocked items.</li>
-      <li>To deliver core arcade gameplay features and optional rewarded/in-app rewards.</li>
-      <li>To maintain game stability, prevent abuse, and improve performance.</li>
+      <li>To authenticate accounts, save and restore gameplay progress, settings and rewards.</li>
+      <li>To operate rankings, avatars, friends, invitations, real-time duels and game moderation.</li>
+      <li>To maintain stability, protect accounts, prevent abuse and support enabled optional features.</li>
     </ul>
-
     <h2>3. How Information Is Shared</h2>
-    <p>
-      We do not sell personal information to data brokers. Information may be processed by trusted service
-      providers (such as Google for Play services, billing, or advertising) strictly to support app functionality
-      and comply with applicable laws.
-    </p>
-
-    <h2>4. Data Retention &amp; Deletion</h2>
-    <p>
-      Data stored locally on your device remains until you clear app data or uninstall <em>Squeeze Me</em>.
-      If you have questions about data associated with your game or wish to request assistance, please contact us
-      using the email address below.
-    </p>
-
+    <p>Your ranked nickname, country, game avatar and ranked score are visible to other players. Friend and player discovery features may show your game name, avatar, player identifier, gameplay skin, online presence and best score. We do not sell personal information to data brokers. Google/Firebase and Render process data to provide authentication, storage and online services. If you choose to share an invitation using WhatsApp or Facebook, your selected service receives the invitation or link you choose to share, subject to its own privacy policy.</p>
+    <h2>4. Data Retention, Controls and Deletion</h2>
+    <p>Local progress and settings remain on your device until removed, reset or uninstalled. Cloud account data is maintained to provide account-linked progress and online play. You may change your nickname, country and game avatar or remove a local custom photo by selecting an illustrated portrait from Profile, sign out, and manage friend relationships. Player reporting is available for safety and fair play.</p>
+    <p>To delete your Squeeze Me account and associated cloud progress, sign in and select <strong>Profile → Delete account</strong>. You may be asked to sign in again for security. You can also request deletion through our <a href="https://squeeze-me-server.onrender.com/delete-account">account deletion page</a> or contact the email below. Deletion removes the game account, associated cloud progress, ranking, player ID and related social records; a limited deletion marker is retained to prevent deleted accounts from being recreated by old requests. Service providers may retain separate operational records as required for security or law. Deleting the game account does not delete your Google account.</p>
     <h2>5. Children's Privacy</h2>
     <p>
       We do not knowingly collect personal information directly from children in violation of applicable laws.
